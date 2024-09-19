@@ -1,3 +1,6 @@
+有時看到別人的舊版本整合包加了什麼好像很厲害的模組，這邊沒加，
+也可以看看是否因失效或沒更新或是有更好的替代品所以我這邊刪除或替代了。
+
 **1.21 → 1.21.1 更新日誌：**
 > - 20240919
 >    - 使用[JourneyMap](https://modrinth.com/mod/journeymap/versions)替換了[VoxelMap](https://modrinth.com/mod/voxelmap-updated/versions)，單純換換病，其他還有[Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap/versions)可以選用
