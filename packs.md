@@ -7,7 +7,7 @@
 [BSL Shaders - Classic](https://modrinth.com/shader/bsl-shaders-classic/versions) 新版偏MC原版的光影版本<br>
 <br>
 
-### **其他材質包**<br>
+### **材質包**<br>
 > 放置遊戲資料夾裡的 resourcepacks 資料夾<br>
 
 [Dramatic Skys](https://modrinth.com/resourcepack/dramatic-skys/versions) 之前有跟鈉的渲染衝突過，如果會崩潰可以先試試去掉這包<br>
