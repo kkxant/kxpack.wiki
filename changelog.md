@@ -1,9 +1,31 @@
-## 26.4-v1.1（2026-12-23）
-更新至 Minecraft 26.4。新增 AppleSkin、Controlling、Shulker Box Tooltip、Ixeris、BadOptimizations、quick pack，Client Sort beta 暫代整理。移除 FPS Reducer、C2ME、Servux、Krypton、Fabric Language Kotlin。資源包 XK Redstone Display、Motschen's Better Leaves 加回，天空包與护眼大补丸先拿掉等更新。完整紀錄：https://modrinth.com/modpack/kxpack/version/26.4-v1.1
-## 26.3-v1（2026-12-23）
-更新至 Minecraft 26.3。完整紀錄：https://modrinth.com/modpack/kxpack/version/26.3-v1
-## 26.2-v1.5（2026-12-23）
-更新至 Minecraft 26.2。完整紀錄：https://modrinth.com/modpack/kxpack/version/26.2-v1.5
+26.3 → 26.4 更新日誌：
+- 20261223
+  - Client Sort beta 暫代整理，SimplesorteR 還沒更新
+  - 刪除 Fabric Language Kotlin 沒模組需要它
+  - 刪除護眼大补丸還沒更新 26.4，先拿掉等更新
+  - MagicLib、Masa Gadget 還沒更新，masa 版先不含
+
+26.2 → 26.3 更新日誌：
+- 20261223
+  - [SimplesorteR](https://modrinth.com/mod/simplesorter/versions) 沒更新，使用 [Client Sort](https://modrinth.com/mod/clientsort/versions?l=fabric) 暫代整理
+  - Masa Gadget 沒更新，這版先不含
+
+26.1.1 → 26.2 更新日誌：
+- 20261223
+  - 使用 [AppleSkin](https://modrinth.com/mod/appleskin/versions) 顯示食物飽食度
+  - 使用 [Controlling](https://modrinth.com/mod/controlling/versions) 按鍵設定可搜尋
+  - 使用 [Shulker Box Tooltip](https://modrinth.com/mod/shulkerboxtooltip/versions) 界伏盒內容預覽
+  - 使用 [Ixeris](https://modrinth.com/mod/ixeris/versions) 改善輸入法
+  - 使用 [BadOptimizations](https://modrinth.com/mod/badoptimizations/versions) 小優化
+  - 使用 [quick pack](https://modrinth.com/mod/quick-pack/versions) 資源包管理
+  - 刪除 FPS Reducer 與 Dynamic FPS 重疊
+  - 刪除 C2ME 多人收益低
+  - 刪除 Servux 只用在伺服器端
+  - 刪除 Krypton 偏伺服器優化
+  - 刪除 Fabric Language Kotlin 這版不需要
+  - 資源包 [XK Redstone Display](https://modrinth.com/resourcepack/xk-redstone-display/versions) 加回
+  - 資源包 Better Leaves 加回，改用 [Motschen's Better Leaves](https://modrinth.com/resourcepack/better-leaves/versions)
+  - 刪除天空包 Hyper Realistic Sky 載入失敗，先拿掉等替代
 
 有時看到別人的舊版本整合包加了什麼好像很厲害的模組，但在懶人包沒看到，<br>
 也可以看看記錄是否因失效、沒更新或是有更好的替代品所以我這邊刪除或替代了。<br>
