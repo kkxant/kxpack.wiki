@@ -1,3 +1,10 @@
+## 26.4-v1.1（2026-12-23）
+更新至 Minecraft 26.4。新增 AppleSkin、Controlling、Shulker Box Tooltip、Ixeris、BadOptimizations、quick pack，Client Sort beta 暫代整理。移除 FPS Reducer、C2ME、Servux、Krypton、Fabric Language Kotlin。資源包 XK Redstone Display、Motschen's Better Leaves 加回，天空包與护眼大补丸先拿掉等更新。完整紀錄：https://modrinth.com/modpack/kxpack/version/26.4-v1.1
+## 26.3-v1（2026-12-23）
+更新至 Minecraft 26.3。完整紀錄：https://modrinth.com/modpack/kxpack/version/26.3-v1
+## 26.2-v1.5（2026-12-23）
+更新至 Minecraft 26.2。完整紀錄：https://modrinth.com/modpack/kxpack/version/26.2-v1.5
+
 有時看到別人的舊版本整合包加了什麼好像很厲害的模組，但在懶人包沒看到，<br>
 也可以看看記錄是否因失效、沒更新或是有更好的替代品所以我這邊刪除或替代了。<br>
 有看到很棒的模組也能推薦我，我再測試是否加進懶人包，感謝。<br>
